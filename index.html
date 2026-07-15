@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dimas Kurniawan - Frontend Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Phosphor Icons: Minimalist & Premium Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+    <!-- Custom Cursor & Background Effects -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-glow"></div>
+    <canvas id="lightning-bg"></canvas>
+
+    <nav class="navbar glass">
+        <div class="container nav-content">
+            <a href="#" class="logo"><i class="ph-fill ph-code" style="vertical-align: middle; color: var(--accent); margin-right: 4px;"></i> Maskur.</a>
+            <ul class="nav-links">
+                <li><a href="#hero">Beranda</a></li>
+                <li><a href="#about">Tentang</a></li>
+                <li><a href="#projects">Proyek</a></li>
+                <li><a href="#contact">Kontak</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <section id="hero" class="hero-section">
+            <div class="container hero-content">
+                <h1 class="hero-title reveal-text">Dimas Kurniawan<br>Frontend Developer</h1>
+                <p class="hero-subtitle reveal-text delay-1">Saya mengubah Layout Kasar menjadi antarmuka web yang indah, interaktif dan berkinerja tinggi.</p>
+                <div class="hero-cta reveal-text delay-2">
+                    <a href="#projects" class="btn btn-primary" style="display: inline-flex; align-items: center; gap: 8px;">
+                        <i class="ph ph-briefcase" style="font-size: 1.2rem;"></i> Lihat Proyek
+                    </a>
+                    <a href="#about" class="btn btn-link" style="display: inline-flex; align-items: center; gap: 4px;">
+                        Tentang Saya <i class="ph ph-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-media scale-in delay-3">
+                <!-- Abstract glowing orb -->
+                <div class="orb"></div>
+            </div>
+        </section>
+
+        <section id="about" class="showcase-section">
+            <div class="container">
+                <div class="sticky-container">
+                    <div class="sticky-text">
+                        <h2 class="section-title fade-up">Tentang Saya</h2>
+                        <p class="fade-up delay-1" style="color: var(--text-secondary); font-size: 1.2rem; line-height: 1.6; max-width: 450px;">
+                            Saya seorang Frontend Web Developer dengan pengalaman programming selama kurang lebih 3 tahun. Saya suka melihat hasil kinerja saya secara realtime yang berupa User Interface (UI).
+                        </p>
+                        
+                        <div class="skills-container fade-up delay-2" style="margin-top: 2rem;">
+                            <h3 style="font-size: 1rem; color: #fff; margin-bottom: 1rem; letter-spacing: 0.05em; text-transform: uppercase;">
+                                <i class="ph ph-stack" style="vertical-align: middle; margin-right: 6px; font-size: 1.2rem;"></i> Tech Stack
+                            </h3>
+                            <div style="display: flex; flex-wrap: wrap; gap: 0.6rem;">
+                                <span class="skill-tag" style="display: inline-flex; align-items: center; gap: 6px;"><i class="ph ph-atom" style="font-size: 1.1rem; color: #61DAFB;"></i> React</span>
+                                <span class="skill-tag" style="display: inline-flex; align-items: center; gap: 6px;"><i class="ph-fill ph-caret-circle-right" style="font-size: 1.1rem; color: #fff;"></i> Next.js</span>
+                                <span class="skill-tag" style="display: inline-flex; align-items: center; gap: 6px;"><i class="ph-fill ph-triangle" style="font-size: 1.1rem; color: #4FC08D;"></i> Vue</span>
+                                <span class="skill-tag" style="display: inline-flex; align-items: center; gap: 6px;"><i class="ph ph-square-logo" style="font-size: 1.1rem;"></i> Vuero</span>
+                                <span class="skill-tag" style="display: inline-flex; align-items: center; gap: 6px;"><i class="ph-fill ph-mountain" style="font-size: 1.1rem; color: #00DC82;"></i> Nuxt</span>
+                                <span class="skill-tag" style="display: inline-flex; align-items: center; gap: 6px;"><i class="ph-fill ph-lightning" style="font-size: 1.1rem; color: #FFD700;"></i> Performance Opt.</span>
+                                <span class="skill-tag" style="display: inline-flex; align-items: center; gap: 6px;"><i class="ph-fill ph-cube" style="font-size: 1.1rem; color: #FFE56B;"></i> Pinia</span>
+                                <span class="skill-tag" style="display: inline-flex; align-items: center; gap: 6px;"><i class="ph-fill ph-file-html" style="font-size: 1.1rem; color: #E34F26;"></i> HTML</span>
+                                <span class="skill-tag" style="display: inline-flex; align-items: center; gap: 6px;"><i class="ph-fill ph-file-css" style="font-size: 1.1rem; color: #1572B6;"></i> CSS</span>
+                                <span class="skill-tag" style="display: inline-flex; align-items: center; gap: 6px;"><i class="ph-fill ph-wind" style="font-size: 1.1rem; color: #38B2AC;"></i> Tailwind</span>
+                                <span class="skill-tag" style="display: inline-flex; align-items: center; gap: 6px;"><i class="ph-fill ph-github-logo" style="font-size: 1.1rem; color: #fff;"></i> Github</span>
+                                <span class="skill-tag" style="display: inline-flex; align-items: center; gap: 6px;"><i class="ph-fill ph-gitlab-logo" style="font-size: 1.1rem; color: #FCA121;"></i> Gitlab</span>
+                                <span class="skill-tag" style="display: inline-flex; align-items: center; gap: 6px;"><i class="ph-fill ph-notebook" style="font-size: 1.1rem; color: #fff;"></i> Notion</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="sticky-visual fade-up delay-2">
+                        <div class="mockup-frame">
+                            <!-- Foto dimas dimasukkan di sini sebagai cover -->
+                            <div class="mockup-screen" style="background-image: url('foto.jpeg'); background-size: cover; background-position: center; animation: none;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="features-section">
+            <div class="container">
+                <h2 class="section-title text-center fade-up" style="margin-bottom: 4rem;">Projects</h2>
+                <div class="grid features-grid" style="grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));">
+                    <!-- Project 1: Fastra AI -->
+                    <div class="feature-card fade-up">
+                        <div style="height: 180px; background: linear-gradient(135deg, rgba(0, 229, 255, 0.05), rgba(10, 10, 14, 0.8)); border-radius: 8px; margin-bottom: 1.5rem; border: 1px solid rgba(0, 229, 255, 0.2); display: flex; align-items: center; justify-content: center; overflow: hidden; position: relative;">
+                            <i class="ph-fill ph-presentation-chart" style="font-size: 4rem; color: var(--accent); opacity: 0.2;"></i>
+                            <div style="position: absolute; bottom: 0; left: 0; width: 100%; height: 50%; background: linear-gradient(to top, var(--surface-color), transparent);"></div>
+                        </div>
+                        <h3>Fastra AI</h3>
+                        <p style="color: var(--accent); font-size: 0.85rem; margin-bottom: 0.5rem; font-family: var(--font-mono); text-transform: uppercase;">AI Presentation Maker</p>
+                        <p style="margin-bottom: 1rem; min-height: 48px;">Aplikasi pembuatan presentasi berbasis AI. Mengotomatisasi pembuatan slide dengan cerdas dan efisien.</p>
+                    </div>
+                    <!-- Project 2: Medmon -->
+                    <div class="feature-card fade-up delay-1">
+                        <div style="height: 180px; background: linear-gradient(135deg, rgba(157, 0, 255, 0.05), rgba(10, 10, 14, 0.8)); border-radius: 8px; margin-bottom: 1.5rem; border: 1px solid rgba(157, 0, 255, 0.2); display: flex; align-items: center; justify-content: center; overflow: hidden; position: relative;">
+                            <i class="ph-fill ph-heartbeat" style="font-size: 4rem; color: var(--accent-purple); opacity: 0.2;"></i>
+                            <div style="position: absolute; bottom: 0; left: 0; width: 100%; height: 50%; background: linear-gradient(to top, var(--surface-color), transparent);"></div>
+                        </div>
+                        <h3>Medmon</h3>
+                        <p style="color: var(--accent-purple); font-size: 0.85rem; margin-bottom: 0.5rem; font-family: var(--font-mono); text-transform: uppercase;">Sentiment Analysis</p>
+                        <p style="margin-bottom: 1rem; min-height: 48px;">Platform analisis sentiment tingkat lanjut. Membaca dan menganalisis emosi dari berbagai data tekstual.</p>
+                    </div>
+                    <!-- Project 3: Brandboss -->
+                    <div class="feature-card fade-up delay-2">
+                        <div style="height: 180px; background: linear-gradient(135deg, rgba(0, 229, 255, 0.05), rgba(10, 10, 14, 0.8)); border-radius: 8px; margin-bottom: 1.5rem; border: 1px solid rgba(0, 229, 255, 0.2); display: flex; align-items: center; justify-content: center; overflow: hidden; position: relative;">
+                            <i class="ph-fill ph-trend-up" style="font-size: 4rem; color: var(--accent); opacity: 0.2;"></i>
+                            <div style="position: absolute; bottom: 0; left: 0; width: 100%; height: 50%; background: linear-gradient(to top, var(--surface-color), transparent);"></div>
+                        </div>
+                        <h3>Brandboss</h3>
+                        <p style="color: var(--accent); font-size: 0.85rem; margin-bottom: 0.5rem; font-family: var(--font-mono); text-transform: uppercase;">Social Media Monitor</p>
+                        <p style="margin-bottom: 1rem; min-height: 48px;">Sistem pantauan untuk setiap sentiment social media. Solusi andal untuk melacak reputasi brand.</p>
+                    </div>
+                    <!-- Project 4: GEOTARA -->
+                    <div class="feature-card fade-up">
+                        <div style="height: 180px; background: linear-gradient(135deg, rgba(0, 229, 255, 0.05), rgba(10, 10, 14, 0.8)); border-radius: 8px; margin-bottom: 1.5rem; border: 1px solid rgba(0, 229, 255, 0.2); display: flex; align-items: center; justify-content: center; overflow: hidden; position: relative;">
+                            <i class="ph-fill ph-image" style="font-size: 4rem; color: var(--accent); opacity: 0.2;"></i>
+                            <div style="position: absolute; bottom: 0; left: 0; width: 100%; height: 50%; background: linear-gradient(to top, var(--surface-color), transparent);"></div>
+                        </div>
+                        <h3>GEOTARA</h3>
+                        <p style="color: var(--accent); font-size: 0.85rem; margin-bottom: 0.5rem; font-family: var(--font-mono); text-transform: uppercase;">Lupakan Kerja, Mulailah Liburan</p>
+                        <p style="margin-bottom: 1rem; min-height: 48px;">Isilah hari-hari libur kamu dengan sesuatu yang membuat kamu tersenyum, tertawa, dan bersyukur.</p>
+                    </div>
+                    <!-- Project 5: Oil Spill Detection -->
+                    <div class="feature-card fade-up delay-1">
+                        <div style="height: 180px; background: linear-gradient(135deg, rgba(157, 0, 255, 0.05), rgba(10, 10, 14, 0.8)); border-radius: 8px; margin-bottom: 1.5rem; border: 1px solid rgba(157, 0, 255, 0.2); display: flex; align-items: center; justify-content: center; overflow: hidden; position: relative;">
+                            <i class="ph-fill ph-drop" style="font-size: 4rem; color: var(--accent-purple); opacity: 0.2;"></i>
+                            <div style="position: absolute; bottom: 0; left: 0; width: 100%; height: 50%; background: linear-gradient(to top, var(--surface-color), transparent);"></div>
+                        </div>
+                        <h3>Oil Spill Detection</h3>
+                        <p style="color: var(--accent-purple); font-size: 0.85rem; margin-bottom: 0.5rem; font-family: var(--font-mono); text-transform: uppercase;">Deteksi Tumpahan Minyak</p>
+                        <p style="margin-bottom: 1rem; min-height: 48px;">Deteksi Tumpahan Minyak di Laut dengan Teknologi AI.</p>
+                    </div>
+                    <!-- Project 6: HRIS -->
+                    <div class="feature-card fade-up delay-2">
+                        <div style="height: 180px; background: linear-gradient(135deg, rgba(0, 229, 255, 0.05), rgba(10, 10, 14, 0.8)); border-radius: 8px; margin-bottom: 1.5rem; border: 1px solid rgba(0, 229, 255, 0.2); display: flex; align-items: center; justify-content: center; overflow: hidden; position: relative;">
+                            <i class="ph-fill ph-users-three" style="font-size: 4rem; color: var(--accent); opacity: 0.2;"></i>
+                            <div style="position: absolute; bottom: 0; left: 0; width: 100%; height: 50%; background: linear-gradient(to top, var(--surface-color), transparent);"></div>
+                        </div>
+                        <h3>HRIS</h3>
+                        <p style="color: var(--accent); font-size: 0.85rem; margin-bottom: 0.5rem; font-family: var(--font-mono); text-transform: uppercase;">Human Resource Info System</p>
+                        <p style="margin-bottom: 1rem; min-height: 48px;">Aplikasi Human Resource Information System (HRIS) yang memudahkan perusahaan dalam mengelola data karyawan.</p>
+                    </div>
+                    <!-- Project 7: Manajemen Sekolah -->
+                    <div class="feature-card fade-up">
+                        <div style="height: 180px; background: linear-gradient(135deg, rgba(255, 215, 0, 0.05), rgba(10, 10, 14, 0.8)); border-radius: 8px; margin-bottom: 1.5rem; border: 1px solid rgba(255, 215, 0, 0.2); display: flex; align-items: center; justify-content: center; overflow: hidden; position: relative;">
+                            <i class="ph-fill ph-buildings" style="font-size: 4rem; color: #FFD700; opacity: 0.2;"></i>
+                            <div style="position: absolute; bottom: 0; left: 0; width: 100%; height: 50%; background: linear-gradient(to top, var(--surface-color), transparent);"></div>
+                        </div>
+                        <h3>Manajemen Sekolah</h3>
+                        <p style="color: #FFD700; font-size: 0.85rem; margin-bottom: 0.5rem; font-family: var(--font-mono); text-transform: uppercase;">Sistem Akademik</p>
+                        <p style="margin-bottom: 1rem; min-height: 48px;">Aplikasi yang digunakan untuk manajemen sekolah secara komprehensif.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="resume" class="resume-section">
+            <div class="container">
+                <h2 class="section-title text-center fade-up" style="margin-bottom: 4rem;">Perjalanan Karir</h2>
+                <div class="resume-grid">
+                    <div class="resume-col fade-up">
+                        <h3><i class="ph-fill ph-graduation-cap" style="color: var(--accent); margin-right: 8px;"></i> Pendidikan</h3>
+                        <div class="resume-item">
+                            <h4>Politeknik Negeri Bandung</h4>
+                            <span class="date">2020 - 2024</span>
+                            <p>Teknik Komputer dan Informatika</p>
+                        </div>
+                        <div class="resume-item">
+                            <h4>SMK PASUNDAN 2 Bandung</h4>
+                            <span class="date">2017 - 2019</span>
+                            <p>Teknik Komputer dan Jaringan</p>
+                        </div>
+                    </div>
+                    <div class="resume-col fade-up delay-1">
+                        <h3><i class="ph-fill ph-briefcase" style="color: var(--accent); margin-right: 8px;"></i> Pengalaman</h3>
+                        <div class="resume-item">
+                            <h4>PT. Teknologi Cakra Internasional - Bandung</h4>
+                            <span class="date">Juni 2023 - September 2023</span>
+                            <p>Frontend Developer | Internship</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="certificates" class="features-section" style="background: rgba(10, 10, 14, 0.4);">
+            <div class="container">
+                <h2 class="section-title text-center fade-up" style="margin-bottom: 4rem;">Sertifikasi & Penghargaan.</h2>
+                <div class="grid features-grid" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));">
+                    <div class="feature-card fade-up">
+                        <div class="icon-wrapper">
+                            <i class="ph-fill ph-certificate"></i>
+                        </div>
+                        <h3>Belajar Membuat Front-end Web untuk Pemula</h3>
+                        <p>Dicoding Indonesia &bull; Januari 2025</p>
+                    </div>
+                    <div class="feature-card fade-up delay-1">
+                        <div class="icon-wrapper">
+                            <i class="ph-fill ph-certificate"></i>
+                        </div>
+                        <h3>Belajar Dasar Pemrograman Web</h3>
+                        <p>Dicoding Indonesia &bull; Januari 2024</p>
+                    </div>
+                    <div class="feature-card fade-up delay-2">
+                        <div class="icon-wrapper">
+                            <i class="ph-fill ph-certificate"></i>
+                        </div>
+                        <h3>Java SpringBoot</h3>
+                        <p>Arutala Lab &bull; Juni 2024</p>
+                    </div>
+                    <div class="feature-card fade-up">
+                        <div class="icon-wrapper">
+                            <i class="ph-fill ph-medal" style="color: var(--accent-purple);"></i>
+                        </div>
+                        <h3>Wakil Pelaksana</h3>
+                        <p>HIMAKOM &bull; Juli 2022</p>
+                    </div>
+                    <div class="feature-card fade-up delay-1">
+                        <div class="icon-wrapper">
+                            <i class="ph-fill ph-certificate"></i>
+                        </div>
+                        <h3>Frontend Developer | Internship</h3>
+                        <p>PT. Teknologi Cakra Internasional &bull; September 2023</p>
+                    </div>
+                    <div class="feature-card fade-up delay-2">
+                        <div class="icon-wrapper">
+                            <i class="ph-fill ph-certificate"></i>
+                        </div>
+                        <h3>Belajar Dasar-Dasar DevOps</h3>
+                        <p>Dicoding &bull; September 2024</p>
+                    </div>
+                    <div class="feature-card fade-up">
+                        <div class="icon-wrapper">
+                            <i class="ph-fill ph-certificate"></i>
+                        </div>
+                        <h3>Memulai Pemrograman Dengan Java</h3>
+                        <p>Dicoding &bull; September 2024</p>
+                    </div>
+                    <div class="feature-card fade-up delay-1">
+                        <div class="icon-wrapper">
+                            <i class="ph-fill ph-certificate"></i>
+                        </div>
+                        <h3>Belajar Dasar Pemrograman JavaScript</h3>
+                        <p>Dicoding &bull; September 2024</p>
+                    </div>
+                    <div class="feature-card fade-up delay-2">
+                        <div class="icon-wrapper">
+                            <i class="ph-fill ph-certificate"></i>
+                        </div>
+                        <h3>Webinar Scrum Practitioner</h3>
+                        <p>Arutala &bull; September 2023</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="contact" class="about-section">
+            <div class="container text-center">
+                <h2 class="section-title fade-up">Mari Berkolaborasi</h2>
+                <p class="fade-up delay-1" style="color: var(--text-secondary); font-size: 1.2rem;">Tertarik untuk bekerja sama? Hubungi saya sekarang.</p>
+                <div class="fade-up delay-2" style="margin-top: 2rem;">
+                    <a href="mailto:dimaskurniawan2290@gmail.com" class="btn btn-primary" style="display: inline-flex; align-items: center; gap: 8px;">
+                        <i class="ph-fill ph-envelope-simple" style="font-size: 1.2rem;"></i> Kirim Email
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2026 Dimas Kurniawan. Frontend Web Developer.</p>
+                <div class="footer-links">
+                    <a href="https://www.linkedin.com/in/maskur17" target="_blank" style="display: inline-flex; align-items: center; gap: 4px;">
+                        <i class="ph-fill ph-linkedin-logo" style="font-size: 1.2rem;"></i> LinkedIn
+                    </a>
+                    <a href="https://github.com/Maskur1711" target="_blank" style="display: inline-flex; align-items: center; gap: 4px;">
+                        <i class="ph-fill ph-github-logo" style="font-size: 1.2rem;"></i> GitHub
+                    </a>
+                    <a href="https://gitlab.com/Maskur-17" target="_blank" style="display: inline-flex; align-items: center; gap: 4px;">
+                        <i class="ph-fill ph-gitlab-logo" style="font-size: 1.2rem;"></i> GitLab
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
